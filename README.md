@@ -11,7 +11,6 @@ simple_test/
 │   └── predict.py         # 预测脚本
 ├── models/                 # 模型存储目录
 │   └── digits_model.joblib # 训练好的手写数字模型
-├── dataset/                # 数据集存储目录
 ├── test/                   # 测试代码目录
 │   └── test_train.py      # 单元测试脚本
 ├── README.md              # 项目说明文件（本文件）
